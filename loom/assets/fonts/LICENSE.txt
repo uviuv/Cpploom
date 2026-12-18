@@ -1,0 +1,11 @@
+Fonts in this directory are distributed under the SIL Open Font License 1.1.
+
+- Inter — Rasmus Andersson — https://github.com/rsms/inter
+- Instrument Serif — Instrument — https://github.com/Instrument/instrument-serif
+- JetBrains Mono — JetBrains — https://github.com/JetBrains/JetBrainsMono
+
+OFL 1.1: https://openfontlicense.org
+
+Chinese text uses the system Noto Sans CJK / Noto Serif CJK fonts
+(Ubuntu package fonts-noto-cjk, also licensed under OFL). They are not
+redistributed with this repository.

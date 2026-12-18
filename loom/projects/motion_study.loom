@@ -1,0 +1,55 @@
+film: motion-study
+title: 慢一点
+duration: 72
+fps: 30
+bpm: 80
+
+scene rush 0 6
+text: 赶路
+sub: RUSH
+
+scene arrive 6 12
+text: 抵达
+sub: ARRIVE
+
+scene scenery 12 19.5
+text: 风景
+sub: 看进心里了吗
+
+scene river 19.5 27
+text: 河流
+sub: RIVER
+
+scene bank 27 33
+text: 岸边
+sub: 坐下来
+
+scene dust 33 40.5
+text: 一粒尘
+sub: A GRAIN OF DUST
+- 未完成
+- 失误
+- 比较
+
+scene tea 40.5 48
+text: 温度刚好
+sub: 踏实
+
+scene moon 48 54
+text: 月亮
+sub: 柔软
+
+scene release 54 61.5
+text: 松弛
+sub: LET GO
+- 允许
+- 意外
+- 眼泪与沉默
+
+scene accept 61.5 67.5
+text: 接纳
+sub: 不完美也可以
+
+scene outro 67.5 72
+text: 慢一点
+sub: 给赶路的你

@@ -1,0 +1,59 @@
+# CppLoom License
+
+Required Notice: Copyright (c) 2026 uviuv (https://github.com/uviuv)
+
+This is a source-available license, **not** an OSI-approved open-source license.
+Use within the scope of this license is free of charge; any use beyond the free scope requires a separate written license from the copyright holder.
+See [`docs/COMMERCIAL.en.md`](docs/COMMERCIAL.en.md) (and [`docs/COMMERCIAL.md`](docs/COMMERCIAL.md) in Chinese) for commercial licensing scope and contact details.
+
+## 1. Definitions
+
+- **Licensor**: `uviuv` (https://github.com/uviuv).
+- **Software**: the Loom / Cpploom engine source code, project code, `.loom` scripts, build scripts and documentation in this repository, as well as modified versions or derivative works based on them.
+- **Output**: finished content — videos, images, audio and the like — rendered, generated or exported using the Software.
+- **You**: the natural person individual exercising the rights granted by this license.
+- **Natural person individual**: a natural person acting in their own name, and not using the Software to provide services to, or produce deliverables for, any company, team, institution or other organization. Accounts operated in the name of a company, team or institution, or work produced and delivered on behalf of others/organizations, are not natural person individuals.
+
+## 2. Free License (natural person individuals only)
+
+Subject to this license, the Licensor grants you, as a natural person individual, a worldwide, non-exclusive, non-transferable, non-sublicensable license to:
+
+1. copy, install and use the Software to create, publish, publicly communicate and **sell Output**;
+2. modify the Software source code for your own use for the purpose of creating Output (modified versions must not be distributed or made available to others);
+3. use Output for any commercial purpose, including but not limited to platform ad revenue, commercial promotion, sponsorship, sponsored work, paid content and client-commissioned videos.
+
+## 3. Ownership of Output
+
+Copyright and all other rights in Output belong to the creator who produced it. The Licensor claims no rights in Output and acquires no license or share of revenue in Output under this license.
+
+## 4. Uses Requiring a Separate Written License
+
+The following uses are **not** covered by the free license and require prior written authorization from the Licensor:
+
+1. any use of the Software by any company, team, institution or organization (a non-natural-person entity), in any form, including internal use, employee training, internal videos or projects delivered to clients;
+2. selling, renting, licensing, sublicensing or distributing the Software, modified versions or compiled binaries;
+3. selling `.loom` templates, plugins, presets or other derivative goods based on the Software;
+4. integrating the Software or modified versions into other software, products, services, internal tools or projects delivered to clients;
+5. distributing, publishing, integrating or making available modified versions or derivative works after secondary development;
+6. using the Software to provide paid rendering, SaaS, done-for-you video, outsourcing or similar services to third parties;
+7. distributing the Software after removing, altering or hiding its copyright notices, license notices or attribution.
+
+All rights in the Software not expressly granted by this license are reserved by the Licensor.
+
+## 5. Notice Retention
+
+When distributing any part of the Software (permitted only after obtaining a written license), you must include a copy of this license or a link to it, together with any notice lines beginning with `Required Notice:`.
+
+## 6. Violation and Termination
+
+Using the Software outside the scope of this license constitutes infringement, and your rights under this license terminate automatically.
+If, within 30 days after receiving a written notice of violation from the Licensor, you obtain an applicable written license or cease all out-of-scope use and take reasonable steps to cure the violation, and the Licensor confirms this in writing, the license may be reinstated; otherwise your license terminates permanently.
+
+## 7. Disclaimer
+
+The Software is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. To the maximum extent permitted by applicable law, the Licensor shall not be liable for any direct, indirect, incidental, special or consequential damages arising from the use of or inability to use the Software.
+
+## 8. Contact
+
+- GitHub: https://github.com/uviuv/Cpploom
+- Email: cpploom@uviuv.com

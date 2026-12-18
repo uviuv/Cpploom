@@ -1,0 +1,30 @@
+# Download bootstrap (Zig / FFmpeg / extracted dev headers) — fetch on demand
+.tools/
+
+# Scratch: test frames, drafts, old outputs
+.work/
+
+# Generated media: every video, poster, contact sheet and WAV
+loom/out/
+
+# Fonts are downloaded by tools/fetch_assets.sh (SIL OFL)
+loom/assets/fonts/*.ttf
+loom/assets/fonts/*.otf
+loom/assets/fonts/*.ttc
+
+# Local video assets
+loom/video/
+
+# 3D film projects built on loom/gfx — local only, the repo tracks just the engine
+loom/films/
+
+# loom/gfx engine build artifacts (libgfx.a, object files, example binary)
+loom/gfx/build/
+
+# Build artifact
+loom/loom
+
+# Object files / editor noise
+*.o
+*.obj
+.DS_Store
